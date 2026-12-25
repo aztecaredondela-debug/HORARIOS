@@ -15,12 +15,18 @@ const pad = n => String(n).padStart(2, "0");
 const diaStr = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 
 // ===== descarga =====
-// Plan A: Worker de Cloudflare. Plan B (si la federación bloquea al Worker): copia "partidos.json"
-// que guarda GitHub Actions en el repositorio cada pocas horas.
+// Plan A: copia "partidos.json" del repositorio, actualizada a diario desde la
+// web pública de la federación (la federación bloquea las peticiones automáticas
+// de GitHub/Worker, así que esa copia es la fuente buena).
+// Plan B: Worker de Cloudflare, por si la copia no estuviera disponible.
 let copiaFecha = null;
 async function descargar() {
   const hoy = diaStr();
   copiaFecha = null;
+  try {
+    const c = await fetch("partidos.json?t=" + Date.now(), { cache: "no-store" });
+    if (c.ok) { copiaFecha = new Date(c.headers.get("last-modified") || Date.now()); return await c.json(); }
+  } catch {}
   if (PROXY) {
     let fallo = "";
     try {
@@ -28,10 +34,6 @@ async function descargar() {
       if (r.ok) { const t = r.headers.get("X-Copia"); if (t) copiaFecha = new Date(+t); return await r.json(); }
       fallo = "La federación respondió " + r.status;
     } catch (e) { fallo = "sin conexión"; }
-    try {
-      const c = await fetch("partidos.json?t=" + Date.now(), { cache: "no-store" });
-      if (c.ok) { copiaFecha = new Date(c.headers.get("last-modified") || Date.now()); return await c.json(); }
-    } catch {}
     throw new Error(fallo);
   }
   const r = await fetch(URL_API, {

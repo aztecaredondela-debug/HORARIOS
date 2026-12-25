@@ -1,0 +1,2182 @@
+[
+ {
+  "fecha": "2027-01-10 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Balonman Porriño Cma",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-10 00:00",
+  "local": "Seis do Nadal - Coia",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pavillón Municipal de Coia",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-10 11:00",
+  "local": "Sar Globalmar",
+  "visitante": "Rias Baixas Rasoeiro BM.",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-16 17:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Planciber Seis do Nadal-Coia",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Atlético Novás A",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Atlético Novás B",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Area de Servicio Lapaman Mareiras Bueu Atletico",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Seis do Nadal - Coia",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pavillón Municipal de Coia",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Ventair As Choqueiras",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sanxenxo Balonman - Visualgal",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pavillon Polideportivo de Vilalonga",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sar Goycar",
+  "visitante": "SD Teucro Diario de Pontevedra",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sar Kiwi Atlantico",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Restaurante Loureiro Mareiras Bueu ATL.",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Hidramaq Deza BM. Lalin",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "A.D. Carballal B",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Calvo Xiria B",
+  "visitante": "Sar Opmobility",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-17 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Sanxenxo Balonman - Hotel Carlos i Silgar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Balonmano Reconquista de Vigo A",
+  "visitante": "Sar Marodri",
+  "pabellon": "Pista Central del Pabellón de las Traviesas",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Balonmano Reconquista de Vigo B",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pabellón Central de As Travesas",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Luceros B",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Luceros A",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "BM Culleredo Sutenor",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "BM Culleredo Despreocupate.es",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Asmubal Meaño",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Tesol Lavadores Vigo",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Sar Goycar",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Kiwi Atlantico",
+  "visitante": "Inmobiliaria Casa Al Coste Mareiras Bueu Atletico",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "E.D Poio Artai",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "BM Culleredo Remax Riazor",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Asmubal Meaño",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellon Coiron Dena",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Quare",
+  "visitante": "Bon Pollo A.D. Carballal",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Club Cisne Carlos Casares",
+  "visitante": "Sar Quare",
+  "pabellon": "Pavillon Multiusos A Xunqueira",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Balonman Poio Artai",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Sar Opmobility",
+  "visitante": "Atlético Novás B",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-24 00:00",
+  "local": "Club Balonman Miño",
+  "visitante": "Sar Globalmar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-30 19:00",
+  "local": "Balonmano Gran Canaria",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellon Leoncio Castellano Arencibia",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Maber Chapela",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Sar Marodri",
+  "visitante": "Balonman Chapela Lavamac Travesia",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Pizzeria Baratto Luceros",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pavillón Municipal de O Gatañal",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Auga de Parada-Atlanticas F",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellón Municipal de Valle Inclán",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Rias Baixas Rasoeiro BM.",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Grupo Nexo Infinity BM Arousa",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pabellon Municipal Colegio de Carril",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Inmobiliaria Casa Al Coste Mareiras Bueu Atletico",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pavillón Pablo Herbello",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Cisne Omma Arquitectura",
+  "visitante": "Sar Kiwi Atlantico",
+  "pabellon": "Pabellon Multiusos A Xunqueira",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Calvo Xiria",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Distevi Seis do Nadal- Coia",
+  "visitante": "Sar Opmobility",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-01-31 00:00",
+  "local": "Ojo de Nomada Balonman Naron",
+  "visitante": "Sar Globalmar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-06 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Rocasa Gran Canaria",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Balonman Porriño \"a\"",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pavillon Municipal de Porriño",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Balonman Porriño \"c\"",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellon Polideportivo Municipal de Porriño",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "BM Linea21 Mi Barrio",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Reprint Arteixo",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Glc Abogados Lavadores Vigo",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sanxenxo Balonman - Visualgal",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pavillon Polideportivo de Vilalonga",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "E.D Poio Artai",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Kiwi Atlantico",
+  "visitante": "BM. Chapela",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Sanxenxo Balonman - Pablo Fernandez",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Martinez & de Castro Balonman Tui Ms",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Calfrima Carballal",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Opmobility",
+  "visitante": "Balonman Chapela",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-07 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Armecons Balonman Pontedeume",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-13 00:00",
+  "local": "Healthy Poke BM Leganes",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pm Manuel Cadenas (leganes)",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Balonmano Reconquista de Vigo A",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pista Central del Pabellón de las Traviesas",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Balonmano Reconquista de Vigo B",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellón Central de As Travesas",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Seis do Nadal - Coia B",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Sar Marodri",
+  "visitante": "Eventualive Seis do Nadal - Coia",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Upi Informatica BM. Lalin",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "La Salmantina Balonman Naron",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Hotel Spa Bosquemar Rasoeiro BM",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Asmubal Meaño",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pabellon Coiron Dena",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "SD Teucro Diario de Pontevedra",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pabellon Multiusos A Xunqueira",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Cisne Omma Arquitectura",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "E.D Poio Artai",
+  "visitante": "Sar Kiwi Atlantico",
+  "pabellon": "Pabellón A Seca",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Prefabricados Faro BM. Lalin",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Balonman Atletico Guardes",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "A Sangriña",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Sar Quare",
+  "visitante": "Seis do Nadal - Coia",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Balonman Chapela",
+  "visitante": "Sar Quare",
+  "pabellon": "Pabellon Municipal Manuel González Soto",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Club BM Abegondo Noroplaza",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Pavimentos Rias Baixas Bueu Atl Balonman",
+  "visitante": "Sar Opmobility",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-14 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "BM Linea21 Max Colchon",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Martinez & de Castro Balonman Tui Cl",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Martinez & de Castro Balonman Tui Al",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Cisne Omma Arquitectura",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Physiovertex Club Balonman Miño",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pavillon Municipal de Os Remedios",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Club BM Abegondo",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pavillon Polideportivo Municipal Cesuras",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Inelsa Solar Asmubal Meaño",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Grupo Nexo Infinity BM Arousa",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Asmubal Meaño",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Kiwi Atlantico",
+  "visitante": "Sanxenxo Balonman - Pablo Fernandez",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "BM. Cangas",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pavillón Municipal de O Gatañal",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Rande Suministros Lavadores Vigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "BM Caselas Restaurante Esfarrapada",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Indupor BM Porriño",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Sar Opmobility",
+  "visitante": "Club Balonmano Atlantico",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-21 00:00",
+  "local": "Martinez & de Castro Balonman Tui",
+  "visitante": "Sar Globalmar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-27 00:00",
+  "local": "Club Balonmano Getasur",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Cdm Alhondiga Sector III (getafe)",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Balonman Chapela Lavamac Travesia",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pabellon Municipal Manuel González Soto",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Maber Chapela",
+  "visitante": "Sar Marodri",
+  "pabellon": "Pabellon Municipal Manuel González Soto",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Balonman Atletico Guardes",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Balonman Porriño Cma",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pavillon Municipal de Porriño",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Seis do Nadal - Coia",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Rias Baixas Rasoeiro BM.",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pabellón Municipal Novo Monte da Vila",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Goycar",
+  "visitante": "E.D Poio Artai",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Kiwi Atlantico",
+  "visitante": "BM. Cangas",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "BM. Chapela",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon Municipal Manuel González Soto",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Balonman Atletico Guardes",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Padthaiwok Mareiras Bueu Atletico",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pavillón Pablo Herbello",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Quare",
+  "visitante": "Luceros",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Quare",
+  "visitante": "BM. Cangas",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Balonman Samertolameu",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "BM Linea 21 Lignum Plus",
+  "visitante": "Sar Opmobility",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-02-28 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "O Grove Paraiso Rasoeiro BM",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Autoescuela Racing Carballal A",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellón Municipal Carballal",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Rande Suministros Carballal B",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellón Municipal Carballal",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Ub Lavadores Vigo Verde",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Marodri",
+  "visitante": "U.B. Lavadores Vigo Negro",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Clinica Dental Paula Gonzalez Chapela Carballal",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Seis do Nadal - Coia",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Ventair As Choqueiras",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon de la Marisma",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Recoletas Salud Sanchez-Valencia - Hand Vall Valladolid",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Sanxenxo Balonman - Visualgal",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "SD Teucro Diario de Pontevedra",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pabellon Multiusos A Xunqueira",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Sar Kiwi Atlantico",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Garciventa Carballal",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Balonman Porriño Jf",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Seguros M Vieito BM Xallas",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Sar Opmobility",
+  "visitante": "Balonman Moaña",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-07 00:00",
+  "local": "Reizentolo Lavadores Vigo B",
+  "visitante": "Sar Globalmar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Balonman Chapela Lavamac Travesia",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon Municipal Manuel González Soto",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Maber Chapela",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellon Municipal Manuel González Soto",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Autoescuela Racing Carballal A",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Sar Marodri",
+  "visitante": "Rande Suministros Carballal B",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Balonman Porriño Cfa",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "BM Culleredo Despreocupate.es",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pabellon Municipal de Almeiras",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Asmubal Meaño",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon Coiron Dena",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Colegio los Sauces A.D. Carballal",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellón Municipal Carballal",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Inmobiliaria Casa Al Coste Mareiras Bueu Atletico",
+  "visitante": "Sar Kiwi Atlantico",
+  "pabellon": "Pavillón Pablo Herbello",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "E.D Poio Artai",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellón A Seca",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Balonman Porriño Ifa",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Grupo Lemaco Xiria Verde",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pavillon Vila de Noia",
+  "competicion": "Liga Ouro",
+  "categoria": "Juvenil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Brigantium Nunegal",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Ferlovi Carballal",
+  "visitante": "Sar Opmobility",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-14 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Alcampo Seis do Nadal - Coia",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Balonman Porriño \"d\"",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Balonman Porriño \"b\"",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Balonman Atletico Guardes Benjamin Azul",
+  "visitante": "Sar Goycar",
+  "pabellon": "A Sangriña",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Balonman Atletico Guardes Benjamin Blanco",
+  "visitante": "Sar Marodri",
+  "pabellon": "A Sangriña",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Instalaciones Parcero BM. Cangas",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Pizzeria Baratto Luceros",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Auga de Parada-Atlanticas F",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Balonmano Perdoma Tenerife",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Rias Baixas Rasoeiro BM.",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pabellón Municipal Novo Monte da Vila",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Grupo Nexo Infinity BM Arousa",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Inmobiliaria Casa Al Coste Mareiras Bueu Atletico",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Kiwi Atlantico",
+  "visitante": "Cisne Omma Arquitectura",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Gaspo Occident BM. Cangas",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "U.B. Lavadores Vigo",
+  "visitante": "Sar Quare",
+  "pabellon": "Pavillon Municipal de Lavadores",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Quare",
+  "visitante": "Fitciones Animacion Carballal",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Liron Store Mareiras Bueu Atletico",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Sar Opmobility",
+  "visitante": "Reizentolo Lavadores Vigo",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-03-21 00:00",
+  "local": "Millaven Cp Lucense",
+  "visitante": "Sar Globalmar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Atlético Novás A",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Sar Marodri",
+  "visitante": "Atlético Novás B",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Area de Servicio Lapaman Mareiras Bueu Atletico",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Cadete",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Reprint Arteixo",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pabellon Municipal de Galan (oseiro ) Arteixo",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Glc Abogados Lavadores Vigo",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon Municipal de Lavadores",
+  "competicion": "Liga Prata",
+  "categoria": "Cadete",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "3com Squad Valsequillo",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellon Municipal Pedro Padilla",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Sanxenxo Balonman - Visualgal",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "E.D Poio Artai",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pavillón A Seca",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "BM. Chapela",
+  "visitante": "Sar Kiwi Atlantico",
+  "pabellon": "Pabellon Municipal Manuel González Soto",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Sanxenxo Balonman - Pablo Fernandez",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pavillon Polideportivo de Vilalonga",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Restaurante Loureiro Mareiras Bueu ATL.",
+  "pabellon": "",
+  "competicion": "Liga Ouro",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-04 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Asmubal Meaño",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Copyman Rasoeiro BM",
+  "visitante": "Sar Marodri",
+  "pabellon": "Pabellón Municipal Novo Monte da Vila",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Tecfrisa Rasoeiro BM",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pabellón Municipal Novo Monte da Vila",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Autoescuela Racing Carballal A",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Rande Suministros Carballal B",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Club Deportivo Balonmano Fuentes Carrionas",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Asmubal Meaño",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "SD Teucro Diario de Pontevedra",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Cisne Omma Arquitectura",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon Multiusos A Xunqueira",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Sar Kiwi Atlantico",
+  "visitante": "E.D Poio Artai",
+  "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Bon Pollo A.D. Carballal",
+  "visitante": "Sar Quare",
+  "pabellon": "Pabellón do Loureiro",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "A.D. Carballal B",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Parrilada la Ronda Arteixo",
+  "visitante": "Sar Opmobility",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-11 00:00",
+  "local": "Club BM Abegondo Noroplaza",
+  "visitante": "Sar Globalmar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Balonman Porriño \"c\"",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Sar Marodri",
+  "visitante": "Balonman Porriño \"a\"",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "Oliveira & Faro Saeplast Cañiza",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Grupo Nexo Infinity BM Arousa",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pabellon Municipal Colegio de Carril",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Asmubal Meaño",
+  "visitante": "Sar Globalmar",
+  "pabellon": "Pabellon Coiron Dena",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Sanxenxo Balonman - Pablo Fernandez",
+  "visitante": "Sar Kiwi Atlantico",
+  "pabellon": "Pavillon Polideportivo de Vilalonga",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "BM. Cangas",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Liga Bronce",
+  "categoria": "Infantil",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Balonman Poio Artai",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Sar Opmobility",
+  "visitante": "Calvo Xiria B",
+  "pabellon": "",
+  "competicion": "1ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-18 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Calmear BM Arousa",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-04-25 00:00",
+  "local": "Seis do Nadal - Coia B",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Colegio Seis do Nadal",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-25 00:00",
+  "local": "Eventualive Seis do Nadal - Coia",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Colegio Seis do Nadal",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-25 00:00",
+  "local": "Martinez & de Castro Balonman Tui Cl",
+  "visitante": "Sar Marodri",
+  "pabellon": "Pavillón Deportivo Municipal Gustavo Rodríguez",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-25 00:00",
+  "local": "Martinez & de Castro Balonman Tui Al",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pavillón Deportivo Municipal Gustavo Rodríguez",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-25 00:00",
+  "local": "Planciber Seis do Nadal-Coia",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pavillón Municipal de Coia",
+  "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
+  "categoria": "Division de Honor Plata Fem.",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-04-25 00:00",
+  "local": "Sanxenxo Balonman - Hotel Carlos i Silgar",
+  "visitante": "Sar Globalmar",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-05-02 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "SD Teucro Pepe Vilas",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-02 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "SD Teucro Rafael Díaz Ureña",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-02 00:00",
+  "local": "Sar Globalmar",
+  "visitante": "Club Balonman Miño",
+  "pabellon": "",
+  "competicion": "2ª Autonomica",
+  "categoria": "Senior Territorial",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-09 00:00",
+  "local": "Sar Impernoroeste",
+  "visitante": "Ub Lavadores Vigo Verde",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-09 00:00",
+  "local": "Sar Rodavigo",
+  "visitante": "U.B. Lavadores Vigo Negro",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-09 00:00",
+  "local": "Edm Salceda",
+  "visitante": "Sar Marodri",
+  "pabellon": "Pavillón Municipal dos Deportes de Salceda de Caselas",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-05-09 00:00",
+  "local": "Edm Salceda \"b\"",
+  "visitante": "Sar Goycar",
+  "pabellon": "Pavillón Municipal dos Deportes de Salceda de Caselas",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-05-09 00:00",
+  "local": "Sar Quare",
+  "visitante": "Club Cisne Carlos Casares",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-09 00:00",
+  "local": "Seis do Nadal - Coia",
+  "visitante": "Sar Quare",
+  "pabellon": "Colegio Seis do Nadal",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-05-23 00:00",
+  "local": "Esmorga BM Arousa Benjamin",
+  "visitante": "Sar Impernoroeste",
+  "pabellon": "Pabellon Municipal Colegio de Carril",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-05-23 00:00",
+  "local": "Asmubal Meaño",
+  "visitante": "Sar Rodavigo",
+  "pabellon": "Pabellon Coiron Dena",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ },
+ {
+  "fecha": "2027-05-23 00:00",
+  "local": "Sar Goycar",
+  "visitante": "Balonmano Reconquista de Vigo A",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-23 00:00",
+  "local": "Sar Marodri",
+  "visitante": "Balonmano Reconquista de Vigo B",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Benxamin Mixto",
+  "categoria": "Benjamin",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-23 00:00",
+  "local": "Sar Quare",
+  "visitante": "Balonman Chapela",
+  "pabellon": "P. MPAL. de Redondela - la Bombonera",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "273",
+  "id_club_visitante": "0"
+ },
+ {
+  "fecha": "2027-05-23 00:00",
+  "local": "Luceros",
+  "visitante": "Sar Quare",
+  "pabellon": "Pavillón Municipal de O Gatañal",
+  "competicion": "Prebenxamin Mixto",
+  "categoria": "Prebenajamin & Benjamin Conjunto *",
+  "id_club_local": "0",
+  "id_club_visitante": "273"
+ }
+]
