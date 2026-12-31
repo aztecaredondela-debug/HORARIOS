@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T08:19+01:00",
+ "actualizado": "2026-12-31T08:19+01:00",
  "partidos": [
   {
    "fecha": "2027-01-10 00:00",
@@ -38,6 +38,46 @@
    "pabellon": "P. MPAL. de Redondela - la Bombonera",
    "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
    "categoria": "Division de Honor Plata Fem.",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-17 00:00",
+   "local": "Sar Impernoroeste",
+   "visitante": "Balonman Porriño \"a\"",
+   "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-17 00:00",
+   "local": "Sar Nosatun",
+   "visitante": "Edm Salceda",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-17 00:00",
+   "local": "Sar Rodavigo",
+   "visitante": "Balonman Porriño \"c\"",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-17 00:00",
+   "local": "Sar Bluenewables",
+   "visitante": "Balonmano Porriño E",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
    "id_club_local": "273",
    "id_club_visitante": "0"
   },
@@ -180,6 +220,46 @@
    "categoria": "Division de Honor Plata Fem.",
    "id_club_local": "273",
    "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-24 00:00",
+   "local": "Alevin 7 Tecglass Lalin",
+   "visitante": "Sar Impernoroeste",
+   "pabellon": "Pavillón Lalín Arena",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-01-24 00:00",
+   "local": "Balonman Porriño \"c\"",
+   "visitante": "Sar Nosatun",
+   "pabellon": "Pavillon Municipal de Porriño",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-01-24 00:00",
+   "local": "Carma Bueu Atletico Balonman",
+   "visitante": "Sar Rodavigo",
+   "pabellon": "Pavillón Pablo Herbello",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-01-24 00:00",
+   "local": "Casa Vacacional A de Luisa Mareiras Bueu Atletico",
+   "visitante": "Sar Bluenewables",
+   "pabellon": "Pavillón Pablo Herbello",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
   },
   {
    "fecha": "2027-01-24 00:00",
@@ -360,6 +440,46 @@
    "categoria": "Division de Honor Plata Fem.",
    "id_club_local": "0",
    "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-01-31 00:00",
+   "local": "Sar Impernoroeste",
+   "visitante": "Alevin 7 Carpinteria Jar Lalin",
+   "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-31 00:00",
+   "local": "Sar Nosatun",
+   "visitante": "Carma Bueu Atletico Balonman",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-31 00:00",
+   "local": "Sar Rodavigo",
+   "visitante": "COL. Losada Lavadores Vigo F2",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-01-31 00:00",
+   "local": "Sar Bluenewables",
+   "visitante": "COL. Sta Cristina Lavadores Vigo F1",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
   },
   {
    "fecha": "2027-01-31 00:00",
@@ -623,6 +743,46 @@
   },
   {
    "fecha": "2027-02-14 00:00",
+   "local": "BM Ribeiro Libreria Goyma",
+   "visitante": "Sar Impernoroeste",
+   "pabellon": "Pabellón Municipal O Consello",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-14 00:00",
+   "local": "COL. Losada Lavadores Vigo F2",
+   "visitante": "Sar Nosatun",
+   "pabellon": "Pabellon Municipal de Lavadores",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-14 00:00",
+   "local": "SD Teucro Mb Consultoria y Proyectos",
+   "visitante": "Sar Rodavigo",
+   "pabellon": "Pabellon Multiusos A Xunqueira",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-14 00:00",
+   "local": "SD Teucro Gabi Ben Modo",
+   "visitante": "Sar Bluenewables",
+   "pabellon": "Pabellon Multiusos A Xunqueira",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-14 00:00",
    "local": "Balonmano Reconquista de Vigo A",
    "visitante": "Sar Impernoroeste",
    "pabellon": "Pista Central del Pabellón de las Traviesas",
@@ -804,6 +964,46 @@
   {
    "fecha": "2027-02-21 00:00",
    "local": "Sar Impernoroeste",
+   "visitante": "BM Ribeiro Rebusca 46",
+   "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-02-21 00:00",
+   "local": "Sar Nosatun",
+   "visitante": "SD Teucro Mb Consultoria y Proyectos",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-02-21 00:00",
+   "local": "Sar Rodavigo",
+   "visitante": "Sanxenxo Balonman - Autobox",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-02-21 00:00",
+   "local": "Sar Bluenewables",
+   "visitante": "E.D Poio Artai Alv7",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-02-21 00:00",
+   "local": "Sar Impernoroeste",
    "visitante": "Martinez & de Castro Balonman Tui Cl",
    "pabellon": "P. MPAL. de Redondela - la Bombonera",
    "competicion": "Benxamin Mixto",
@@ -958,6 +1158,46 @@
    "pabellon": "Cdm Alhondiga Sector III (getafe)",
    "competicion": "Campeonato Estatal de División de Honor Plata Femenina",
    "categoria": "Division de Honor Plata Fem.",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-28 00:00",
+   "local": "Lares BM. Cangas",
+   "visitante": "Sar Impernoroeste",
+   "pabellon": "Pavillón Municipal de O Gatañal",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-28 00:00",
+   "local": "Sanxenxo Balonman - Autobox",
+   "visitante": "Sar Nosatun",
+   "pabellon": "Pavillon Polideportivo de Vilalonga",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-28 00:00",
+   "local": "U.B. Lavadores Vigo M",
+   "visitante": "Sar Rodavigo",
+   "pabellon": "Pabellon Municipal de Lavadores",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-02-28 00:00",
+   "local": "Luceros B",
+   "visitante": "Sar Bluenewables",
+   "pabellon": "Pavillón Municipal de O Gatañal",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
    "id_club_local": "0",
    "id_club_visitante": "273"
   },
@@ -1123,6 +1363,36 @@
   },
   {
    "fecha": "2027-03-07 00:00",
+   "local": "Sar Impernoroeste",
+   "visitante": "Luceros A",
+   "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-03-07 00:00",
+   "local": "Sar Nosatun",
+   "visitante": "U.B. Lavadores Vigo M",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-03-07 00:00",
+   "local": "Voz y Sonido Producciones BM Arousa",
+   "visitante": "Sar Bluenewables",
+   "pabellon": "Pabellon Municipal Colegio de Carril",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-03-07 00:00",
    "local": "Autoescuela Racing Carballal A",
    "visitante": "Sar Rodavigo",
    "pabellon": "Pabellón Municipal Carballal",
@@ -1280,6 +1550,36 @@
    "categoria": "Senior Territorial",
    "id_club_local": "0",
    "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-03-14 00:00",
+   "local": "Cisne Coverwind",
+   "visitante": "Sar Impernoroeste",
+   "pabellon": "Pabellon Multiusos A Xunqueira",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-03-14 00:00",
+   "local": "Sar Rodavigo",
+   "visitante": "Sar Nosatun",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-03-14 00:00",
+   "local": "Sar Bluenewables",
+   "visitante": "La Palmera Carballal 2016",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
   },
   {
    "fecha": "2027-03-14 00:00",
@@ -1623,6 +1923,26 @@
   },
   {
    "fecha": "2027-04-04 00:00",
+   "local": "Atlético Novás B",
+   "visitante": "Sar Rodavigo",
+   "pabellon": "Pabellón Municipal de O Rosal",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-04-04 00:00",
+   "local": "Club Balonman Miño",
+   "visitante": "Sar Bluenewables",
+   "pabellon": "Pavillon Municipal de Os Remedios",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-04-04 00:00",
    "local": "Sar Goycar",
    "visitante": "Atlético Novás A",
    "pabellon": "P. MPAL. de Redondela - la Bombonera",
@@ -1738,6 +2058,46 @@
    "pabellon": "",
    "competicion": "2ª Autonomica",
    "categoria": "Senior Territorial",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-04-11 00:00",
+   "local": "Sar Impernoroeste",
+   "visitante": "Atlético Novás A",
+   "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-04-11 00:00",
+   "local": "Sar Rodavigo",
+   "visitante": "Balonmano Reconquista de Vigo B",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-04-11 00:00",
+   "local": "Sar Nosatun",
+   "visitante": "Atlético Novás B",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-04-11 00:00",
+   "local": "Sar Bluenewables",
+   "visitante": "BM Cidade das Burgas",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
    "id_club_local": "273",
    "id_club_visitante": "0"
   },
@@ -1973,6 +2333,46 @@
   },
   {
    "fecha": "2027-04-25 00:00",
+   "local": "Balonmano Reconquista de Vigo A",
+   "visitante": "Sar Impernoroeste",
+   "pabellon": "Pista Central del Pabellón de las Traviesas",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-04-25 00:00",
+   "local": "Soto Seguros BM Chapela",
+   "visitante": "Sar Rodavigo",
+   "pabellon": "Pabellon Municipal Manuel González Soto",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-04-25 00:00",
+   "local": "Balonmano Reconquista de Vigo B",
+   "visitante": "Sar Nosatun",
+   "pabellon": "Pista Central del Pabellón de las Traviesas",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-04-25 00:00",
+   "local": "Marmoles y Granitos Redondela Balonman Chapela",
+   "visitante": "Sar Bluenewables",
+   "pabellon": "Pabellon Municipal Manuel González Soto",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-04-25 00:00",
    "local": "Seis do Nadal - Coia B",
    "visitante": "Sar Impernoroeste",
    "pabellon": "Colegio Seis do Nadal",
@@ -2064,6 +2464,46 @@
   {
    "fecha": "2027-05-09 00:00",
    "local": "Sar Impernoroeste",
+   "visitante": "Martinez & de Castro Balonman Tui Fm",
+   "pabellon": "Pabellon Municipal de Redondela `a Bombonera´",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-05-09 00:00",
+   "local": "Sar Rodavigo",
+   "visitante": "Vitaldent BM. Cangas",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-05-09 00:00",
+   "local": "Sar Nosatun",
+   "visitante": "Soto Seguros BM Chapela",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-05-09 00:00",
+   "local": "Sar Bluenewables",
+   "visitante": "Praxe Rasoeiro BM",
+   "pabellon": "P. MPAL. de Redondela - la Bombonera",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "273",
+   "id_club_visitante": "0"
+  },
+  {
+   "fecha": "2027-05-09 00:00",
+   "local": "Sar Impernoroeste",
    "visitante": "Ub Lavadores Vigo Verde",
    "pabellon": "P. MPAL. de Redondela - la Bombonera",
    "competicion": "Benxamin Mixto",
@@ -2118,6 +2558,46 @@
    "pabellon": "Colegio Seis do Nadal",
    "competicion": "Prebenxamin Mixto",
    "categoria": "Prebenajamin & Benjamin Conjunto *",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-05-23 00:00",
+   "local": "Rias Baixas Rasoeiro BM",
+   "visitante": "Sar Impernoroeste",
+   "pabellon": "Pabellón Municipal Novo Monte da Vila",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-05-23 00:00",
+   "local": "Edm Salceda",
+   "visitante": "Sar Rodavigo",
+   "pabellon": "Pavillón Municipal dos Deportes de Salceda de Caselas",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-05-23 00:00",
+   "local": "Vitaldent BM. Cangas",
+   "visitante": "Sar Nosatun",
+   "pabellon": "Pavillón Municipal de O Gatañal",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
+   "id_club_local": "0",
+   "id_club_visitante": "273"
+  },
+  {
+   "fecha": "2027-05-23 00:00",
+   "local": "Club Cisne Greenfield Advisory",
+   "visitante": "Sar Bluenewables",
+   "pabellon": "Pavillon Multiusos A Xunqueira",
+   "competicion": "Alevin Mixto 7",
+   "categoria": "Alevin",
    "id_club_local": "0",
    "id_club_visitante": "273"
   },
